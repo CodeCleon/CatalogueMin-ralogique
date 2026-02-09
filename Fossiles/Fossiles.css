@@ -1,0 +1,98 @@
+#BlocPage
+{
+	height:100%;
+	width:99%;
+}
+body{
+    font-family:arial,verdana;
+    background-color:beige;
+}
+
+/*Edifice de l'en-tête*/
+header.navigation{
+	background-image:url(../images/banniere-de-mineraux-bruts.jpeg);
+	background-size:auto 250px;
+	background-repeat:no-repeat;
+	background-attachment: absolute;
+	background-position: 350px 0px;
+	background-color:white;
+}
+nav p{padding:5px; margin:5px;}
+p.accroche{background-color:azure; width:50%; opacity:0.8}
+
+/*Définiton des liens*/
+nav{font-size: 1.1em;}
+
+.lien-navigation a{text-decoration:none;}
+ul.lien-navigation{list-style-type: "♦  ";}
+.lien-navigation li:hover{padding-left:15px;}
+.lien-navigation li:nth-child(1){color:green;}
+.lien-navigation li:nth-child(2){color:brown;}
+.lien-navigation li:nth-child(3){color:purple;}
+.lien-navigation li:nth-child(4){color:orange;}
+.lien-navigation li:nth-child(5){color:red;}
+.lien-navigation li:nth-child(6){color:gray; list-style-type:">  ";}
+
+/* Liens vers les fiches */
+.fiche{display:flex; flex-flow: row wrap; justify-content: center; align-items: center;}
+.fiche a{text-decoration: none;}
+.fiche a:hover{background-color: #ccc; padding:5px 100px 5px 100px;}
+
+figure img{height:320px; width:480px;}
+.fiche figcaption{
+	background-color: whitesmoke; 
+	padding:15px; margin:30px;
+	border-radius:5px;
+	box-shadow:3px 3px 3px gray;
+	color:blue;
+	text-align: center;
+}
+
+/* En-tete de la fiche */
+.en-tete{
+	display:flex; 
+	flex-direction:row;
+	justify-content: space-evenly;
+	background-color: antiquewhite;
+	filter:opacity(85%);
+	list-style:none;}
+.en-tete li{padding: 0px 30px 0px 30x;}
+.en-tete a{text-decoration: none; padding: 0px 30px 0px 30px;}
+.en-tete li:hover{background-color: cadetblue; padding: 0px 30px 0px 30px;}
+.ici{background-color: crimson;}
+
+/* Définition du Texte */
+h3,h4
+{
+	text-decoration:underline;
+	text-transform:uppercase;
+}
+
+.Texte{
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	text-align:center;
+	height:auto;
+	width:50%;
+	margin:auto;
+}
+.texte{padding:5px; margin:15px;}
+
+.section-supp{padding:5px; margin:5px; width:20%; position:absolute; left:15px;}
+.information-supplementaire{font-weight:600;}
+.italique{font-style: italic;}
+
+footer
+{
+	border:1px solid black;
+	width:99%;
+	padding:5px;
+	background-color:teal;}
+
+/* Alethopteris */
+body.Alethopteris{background-color: gainsboro;}
+header.Alethopteris{background-color:yellowgreen;}
+.Alethopteris h1{text-align: center; font-size: 5em;}
+.supp_image{height: 144px; width:256px; position:relative; top:0px; right: 50px;}
+.images_alethopteris{height: 320px; width:480px; position:absolute; top:150px; right:5px;}

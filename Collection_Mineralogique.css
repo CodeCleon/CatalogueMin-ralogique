@@ -1,0 +1,210 @@
+/*Définition des Polices de texte de la page web*/
+/* Commun */
+@font-face {
+    font-family:"radiometry";
+    src:url("../Police/radiometry.ttf");
+}
+@font-face{
+    font-family:"arial.ttf";
+    src:url("../Police/arial.ttf");
+}
+
+body{
+    font-family:arial,verdana;
+    background-color:beige;
+}
+h1,h2,h3,h4,h5{
+    font-family:radiometry;
+    text-shadow: 1px 1px 2px white;
+    text-transform: uppercase;
+}
+
+/*Dimension de la page web*/
+#BlocPage{
+    height:100%;
+    width:99%;
+}
+
+/*Edifice de l'en-tête*/
+header{
+    background-image:url(images/banniere-de-mineraux-bruts.jpeg);
+    /*background-size:contain;*/
+    background-size:auto 250px;
+    background-repeat:no-repeat;
+    background-attachment:absolute;
+    background-position: 350px 0px;
+    background-color:white;
+    display: flex;
+    flex-flow: column;
+    justify-content:space-between;
+    height:275px;
+}
+
+p.accroche{background-color:azure; width:50%; opacity:0.8;}
+
+/*Définiton des liens*/
+nav{
+    background-color:#cabada;
+    position: fixed;
+    font-size: 1.1em; 
+    border:#1d313f dotted 1px;
+    border-radius: 10px;
+    padding: 0px 0px 5px 2px;
+    min-width: 15%;   
+}
+a:hover{padding-left:15px;}
+a:focus{
+	background-color:#1d313f;
+	color:white;
+	outline-color:deepskyblue;
+}
+
+.lien-navigation a{text-decoration:none; transition: transform 1s;}
+ul.lien-navigation li:hover{transform:scale(1.1);}
+ul.lien-navigation{list-style-type: "♦  ";}
+.lien-navigation li:nth-child(1){color:green; list-style-type:">  ";}
+.lien-navigation li:nth-child(2){color:brown;}
+.lien-navigation li:nth-child(3){color:purple;}
+.lien-navigation li:nth-child(4){color:orange;}
+.lien-navigation li:nth-child(5){color:red;}
+.lien-navigation li:nth-child(6){color:gray;}
+/* Commun */
+
+/*Definition des listes à puces*/
+ul{
+    margin:30px;
+    padding:1px;
+    list-style-type:square;
+}
+ul ul{list-style-type:disclosure-closed;}
+ul.romain{list-style-type:upper-roman;}
+
+ul li{
+    margin:2px;
+    padding:1px;
+}
+ul li ul li{list-style-type:circle; padding:2px; margin:2px;}
+ul li ul li ul li{list-style-type:'-';}
+
+            /*Balise simple*/
+
+/*Attribut qui décide de la forme des nom propre*/
+strong{
+    text-decoration:underline wavy red;
+    font-weight:bold;
+ }
+/*Cette balise mark indique la def d'un mineral*/
+mark{background-color: yellow;}
+article{border:2px dotted black; padding:12px; height:280px;}
+
+
+/*Attribut des mots en latin, grec*/
+.latin{
+    font-style:italic;
+    text-decoration:underline dotted black
+}
+
+p{
+    padding-top:1px;
+    padding-bottom:10px;
+    text-align: justify;
+    color:black;
+}
+
+figure {
+    border: thin #c0c0c0 solid;
+    display: flex;
+    flex-flow: column;
+    padding: 5px;
+    max-width: 220px;
+    margin: auto;
+    float:left;
+    position:relative;
+    bottom:6px;
+}
+img {
+    max-width: 220px;
+    max-height: 150px;
+}
+figcaption {
+    background-color: #222;
+    color: #fff;
+    font: italic smaller sans-serif;
+    padding: 3px;
+    text-align: center;
+}
+
+/*Définition des blocs*/
+main{display: flex;
+    justify-content:center;
+    align-items:center;}
+.contenu{   
+            height:auto;
+            width: 1100px;
+            display:flex;
+            flex-flow: row wrap;
+            /*flex-direction: row;
+            flex-wrap: wrap;*/
+            justify-content:space-around;
+            align-items:flex-start;
+            align-content: space-around; 
+            padding:20px;
+            margin:20px;
+            border:2px solid black;
+            box-shadow: 5px 5px 3px black;
+            background-color:whitesmoke;
+}
+.contenant:nth-child(1){background-color:silver;           word-wrap:break-word; margin:15px; padding:12px; overflow:auto; height:310px;}
+.contenant:nth-child(2){background-color:limegreen;        word-wrap:break-word; margin:12px; padding:8px; overflow:auto; min-height:300px; max-height:650px; width:auto;} 
+.contenant:nth-child(3){background-color:rgb(206, 5, 206); word-wrap:break-word; margin:12px; padding:8px; overflow:auto; min-height:300px; max-height:650px; width:auto;}
+.contenant:nth-child(4){background-color:teal;             word-wrap:break-word; margin:12px; padding:8px; overflow:auto; min-height:300px; max-height:650px; width:auto;}
+.contenant:nth-child(5){background-color:olive;            word-wrap:break-word; margin:12px; padding:8px; overflow:auto; min-height:300px; max-height:650px; width:auto;}
+
+/*Définition du bas de page*/
+footer{background-color: gray; margin:20px; padding:10px;}
+
+/* Animation cristal */
+div.animation{background-color:#ada; 
+                min-width:8%;max-width:10%; height:300px; 
+                position:fixed; right:10px; 
+                border-radius:20px;
+                display:flex;
+                flex-flow:row wrap;
+                justify-content: flex-end;
+                align-items: flex-end;}
+div.cristal:nth-child(1){background-color:blueviolet; width:33%; height:50px; flex-grow: 1; border-radius:35% 35% 0 0;
+                position:relative; left:33%; z-index: 5;
+                            transform: rotate(-0deg);
+                            animation-name:cristalPousse;
+                            animation-duration: 8s; 
+                            animation-timing-function: linear;
+                            animation-delay:1s; 
+                            animation-iteration-count:infinite;}
+@keyframes cristalPousse{
+    from{height:50px;}
+    to{height:300px;}
+}
+
+div.cristal:nth-child(2){background-color:purple; width:33%; height:50px; flex-grow: 1; border-radius:35% 35% 0 0; 
+                position:relative; left:0%; z-index: 10;
+                        animation-name:cristalPousse2;
+                        animation-duration: 8s; 
+                        animation-timing-function: linear;
+                        animation-delay:1s; 
+                        animation-iteration-count:infinite;}
+@keyframes cristalPousse2{
+    from{height:50px;}
+    to{height:200px;}
+}
+
+div.cristal:nth-child(3){background-color:rebeccapurple; width:33%; height:50px; flex-grow: 1; border-radius:35% 35% 0 0;
+            position:relative; right:33%; z-index: 15;
+                        animation-name:cristalPousse3;
+                        animation-duration: 8s; 
+                        animation-timing-function: linear;
+                        animation-delay:1s; 
+                        animation-iteration-count:infinite;}
+@keyframes cristalPousse3{
+from{height:50px;}
+to{height:100px;}
+}

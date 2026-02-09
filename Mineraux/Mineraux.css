@@ -1,0 +1,163 @@
+/*Selectionne l'élément racine du document. Pour l'html c'est <html>*/
+:root{
+	font-family:arial,verdana;
+    background-color:beige;
+	height:100%;
+	width:99%;
+}
+
+/*Edifice de l'en-tête*/
+nav.section_classe_par_alphabet{position:sticky; top:0px; background-color: #eee;}
+header.navigation{
+	background-image:url(../images/banniere-de-mineraux-bruts.jpeg);
+	background-size:auto 250px;
+	background-repeat:no-repeat;
+	background-attachment: scroll;
+	background-position: 350px 0px;
+	background-color:white;
+}
+nav p{padding:5px; margin:5px;}
+p.accroche{background-color:azure; width:50%; opacity:0.8}
+
+/* Définition de l'en-tete des fiches */
+nav{font-size: 1.1em;}
+.navigation h1{font-size: 2em; text-align:left; font-family: Helvetica, Arial,Verdana;}
+
+.lien-navigation a{text-decoration:none;}
+ul.lien-navigation{list-style-type: "♦  ";}
+.lien-navigation li:hover{padding-left:15px;}
+.lien-navigation li:nth-child(1){color:green;}
+.lien-navigation li:nth-child(2){color:brown;}
+.lien-navigation li:nth-child(3){color:purple; list-style-type:">  ";}
+.lien-navigation li:nth-child(4){color:orange;}
+.lien-navigation li:nth-child(5){color:red;}
+.lien-navigation li:nth-child(6){color:gray;}
+
+/* Liens vers les fiches */
+.section_classe_par_alphabet{display: flex; flex-flow:row wrap; gap:5px;}
+.section_classe_par_alphabet a {padding-top: 10px; text-decoration: none;}
+
+.fiche{display:flex; flex-flow: row wrap; justify-content: center; align-items: center;}
+div .fiche{margin:15px 0px 15px 0px; border:dashed #5ea;}
+.fiche a{text-decoration: none;}
+figure:hover, figcaption:hover{background-color: #ccc; border-radius:5px;}
+
+figure img{height:320px; width:480px;}
+.fiche figcaption{
+	background-color: whitesmoke; 
+	padding:15px; margin:30px;
+	border-radius:5px;
+	box-shadow:3px 3px 3px gray;
+	color:blue;
+	text-align: center;
+}
+
+/* Fiches */
+		/* En-tete de la fiche*/
+.en-tete{
+	display:flex; 
+	flex-flow:row wrap;
+	justify-content: space-evenly;
+	background-color: antiquewhite;
+	filter:opacity(85%);
+	list-style:none;
+	font-weight: bold;}
+.en-tete li{padding: 0px 30px 0px 30px;}
+.en-tete a{text-decoration: none; padding: 0px 30px 0px 30px;}
+.en-tete li:hover{background-color: cadetblue; padding: 0px 30px 0px 30px;}
+.ici{background-color: crimson;}
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////*/
+/* Définition des fiches sur des mobiles */
+/* Sur les écrans, quand la largeur de la fenêtre fait au maximum 1280px */
+@media screen and (max-width: 1280px)
+{
+	nav.en-tete{display:flex; flex-flow:column wrap;}
+	section.images{display:none;}
+	section.section-supp{padding:10px; width:40%; position:relative; left:30%; 
+							border: 1px solid #ccc; box-shadow: 3px 3px 5px #888;}
+}
+/* Sur tous types d'écran, quand la largeur de la fenêtre est comprise entre 1024px et 1280px */
+@media all and (min-width: 1024px) and (max-width: 1280px)
+{}
+/* Sur tous types d'écrans orientés verticalement */
+@media all and (orientation: portrait)
+{}
+
+
+/*////////////////////////////////////////////////////////////////////////////////////////////////*/
+	/* Stucturation & Definition du texte */
+header, .en-tete, .section-supp{border-radius:25px;}
+header h1 {
+	text-align: center; font-size:5em; padding: 10px 5px 0px 5px;}
+
+h3,h4{
+	text-decoration:underline; text-transform:uppercase;}
+
+	
+.Texte{
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	text-align:center;
+	height:auto;
+	width:55%;
+	margin:auto;
+}
+.texte{padding:5px; margin:15px;}
+.texte ul{text-align: justify;}
+.information-principale{min-height:600px; max-width: 100%;}
+figure figcaption{font-size:0.8em;}
+
+.lettrine{font-size: 2em; color: orange;} /*Première lettre des paragraphes*/
+i, .italic, .latin,.grec, .langue_origine{font-style:italic; font-size:1.1em;} /*Provenance d'un mot*/
+b, .signification, .nom{font-weight:bold;} /* Définition en gras, signification d'un texte*/
+mark{background-color: rgba(255, 255, 400, .2); padding:0px 2px 0px 2px; font-style: italic; font-weight:600;} /*Personne citée*/
+.element_chimique{color: #696969;}/* Coloration des élément chimique du tableau périodique des éléments*/
+
+.mineraux_int{font-style: oblique; font-weight: bolder; text-decoration: none; color:blue;} /*Minéraux référencé dans  le classeur*/
+.mineraux_ext{font-style: oblique; font-weight: bolder; text-decoration: none; color:purple;} /*Minéraux référencé dans  wikipédia*/
+.introuvable{font-style: oblique; font-weight: bolder; text-decoration: none; color:blueviolet; cursor:help;} /*Mineraux dont la page Wiki est inexistante*/
+
+/* Anottation à gauche */
+.section-supp{padding:10px; width:20%; position:absolute; left:15px; border: 1px solid #ccc; box-shadow: 3px 3px 5px #888;}
+.information-supplementaire{font-weight:600;}
+
+
+/* Définition des Images */
+.images{
+	position:absolute; right:10px; top:250px;
+	max-width:400px; max-height:650px;
+	overflow:scroll;
+	display:flex; flex-flow:row wrap;
+	gap:5px;}
+.images_mineraux{
+	width:300px; height:auto;
+}
+.cristaux{
+	width: 50px; height:50px;
+}
+
+/* Bas de Page */
+footer{
+	border:1px solid black;
+	width:99%;
+	margin-top:7%;
+	padding:5px;
+	background-color:teal;
+	display:flex;
+	flex-flow:row wrap;
+	justify-content: space-around;}
+
+	/*Commun*/
+	.pourcenTableFer{font-size:0.7em; font-weight: bold; margin-top:8vh;}
+	.pourcenTableFer h4{text-align: left}
+	.pourcenTableFer table{border-collapse: collapse; text-align: center;}
+	.pourcenTableFer thead{background-color:oldlace;}
+	.pourcenTableFer table thead, tbody, tr, td{border:2px solid black; padding:15px}
+	/*Actinolite*/
+	.Actinolite tbody tr td:nth-child(even){background-color:gold;}
+	.Actinolite tbody tr td:nth-child(odd){background-color:lightgreen;}
+	/* Olivine */
+	.Olivine tbody tr td:nth-child(even){background-color:green;}
+	.Olivine tbody tr td:nth-child(odd){background-color:olive;}

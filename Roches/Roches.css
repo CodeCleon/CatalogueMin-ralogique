@@ -1,0 +1,111 @@
+#BlocPage
+{
+	height:100%;
+	width:99%;
+}
+body{
+    font-family:arial,verdana;
+    background-color:beige;
+}
+
+/*Edifice de l'en-tête de la page de navigation*/
+header.navigation{
+	background-image:url(../images/banniere-de-mineraux-bruts.jpeg);
+	background-size:auto 250px;
+	background-repeat:no-repeat;
+	background-attachment: absolute;
+	background-position: 350px 0px;
+	background-color:white;
+}
+nav p{padding:5px; margin:5px;}
+p.accroche{background-color:azure; width:50%; opacity:0.8}
+
+/* Définition des liens */
+nav{font-size: 1.1em;}
+
+.lien-navigation a{text-decoration:none;}
+ul.lien-navigation{list-style-type: "♦  ";}
+.lien-navigation li:hover{padding-left:15px;}
+.lien-navigation li:nth-child(1){color:green;}
+.lien-navigation li:nth-child(2){color:brown; list-style-type:">  ";}
+.lien-navigation li:nth-child(3){color:purple;}
+.lien-navigation li:nth-child(4){color:orange;}
+.lien-navigation li:nth-child(5){color:red;}
+.lien-navigation li:nth-child(6){color:gray;}
+
+/* Liens vers les fiches */
+.fiche{display:flex; flex-flow: row wrap; justify-content: center; align-items: center;}
+.fiche a{text-decoration: none;}
+.fiche a:hover{background-color: #ccc; padding:5px 100px 5px 100px;}
+
+figure img{height:320px; width:480px;}
+.fiche figcaption{
+	background-color: whitesmoke; 
+	padding:15px; margin:30px;
+	border-radius:5px;
+	box-shadow:3px 3px 3px gray;
+	color:blue;
+	text-align: center;
+}
+
+/* Fiches */
+	/* Menu déroulant */
+.encadre_en-tete{
+	display: none; /* Créer un encadrement en tant qu'élément inline-block */
+	padding: 5px; /* Espace intérieur de l'encadrement */
+	border: 2px solid #ccc; /* Bordure de l'encadrement */}
+#survole-mineraux:hover{
+	background-color: #f0f0f0;
+    padding: 10px; /* Espace intérieur du bloc div */
+    border: 1px solid #ccc; /* Bordure du bloc div */
+    margin: 0; /* Supprimer toute marge du bloc div */}
+#lien-survole:hover + .encadre_en-tete{display: inline-block; /* Afficher l'encadrement lorsque le lien est survolé */}
+
+	/* En-tete de la fiche*/
+.en-tete{
+	display:flex; 
+	flex-direction:row;
+	justify-content: space-evenly;
+	background-color: antiquewhite;
+	filter:opacity(85%);
+	list-style:none;}
+.en-tete li{padding: 0px 30px 0px 30px;}
+.en-tete a{text-decoration: none; padding: 0px 30px 0px 30px;}
+.en-tete li:hover{background-color: cadetblue; padding: 0px 30px 0px 30px;}
+.ici{background-color: crimson;}
+
+	/* Definition du texte */
+h3,h4{text-decoration:underline; text-transform:uppercase;}
+
+.Texte{
+	display:flex;
+	flex-direction:column;
+	align-items:center;
+	text-align:center;
+	height:auto;
+	width:50%;
+	margin:auto;
+}
+.texte{padding:5px; margin:15px;}
+
+.section-supp{padding:5px; margin:5px; width:20%; position:absolute; left:15px;}
+.information-supplementaire{font-weight:600;}
+
+footer{
+	border:1px solid black;
+	width:99%;
+	padding:5px;
+	background-color:teal;}
+
+
+/*Marbre*/
+body.Marbre{background-color: aliceblue;}
+header.Marbre{
+	background-image:url(images/marbre.jpg); 
+	background-attachment: local;
+	background-size:auto; 
+	background-position: center;
+	background-repeat:repeat;
+}
+.Marbre h1{text-align: center; font-size: 5em;}
+.images{position:absolute; right:0px; top:250px;}

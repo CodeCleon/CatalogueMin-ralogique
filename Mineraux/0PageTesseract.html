@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8">
+        <title>Tesseract</title>
+        <link rel="stylesheet" href="style.css">
+        <style>
+            section{text-align:center;}
+            form {display:flex; flex-flow:column wrap; gap:10px; max-width:33%; margin:auto;}
+            form label{font-weight:bold;}
+            form input{padding:5px; border:1px solid #ccc; border-radius:5px;}
+            form button{padding:5px; border:1px solid #ccc; border-radius:5px; background-color:#007bff; color:white;}
+            form button:hover{background-color:#0056b3; cursor:pointer;}
+        </style>
+    </head>
+    <body>
+        <div id="BlocPage">
+            <header>
+                <h1>Tesseract Projet</h1>
+                <p>Un projet qui vise à placer du texte d'une image à une page web déjà existante
+            </header>
+            <main>
+                <section>
+                    <h2>Selection de l'image à scanner</h2>
+                    <form>
+                        <label for="image">Image</label>
+                            <input type="file" id="image" name="image">
+                        <label for="page">Nom de la Page</label>
+                            <input type="text" id="page" name="page">
+                        <button type="submit">Ajouter</button>
+                    </form>
+                </section>
+            </main>
+            <footer>
+                <p>Toutes reproductions non autorisée</p>
+            </footer>
+        </div>
+    </body>
+</html>
